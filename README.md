@@ -78,7 +78,7 @@ const fikri = {
 
 **Recent Commits**
 
-1. Committed to a private repository · Nov 28, 2026
+1. Committed to [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/commit/ba96ebaa9078481427542b3f28e72672f782d805) · Dec 1, 2026
 2. Committed to a private repository · Nov 28, 2026
 3. Committed to a private repository · Nov 28, 2026
 4. Committed to a private repository · Nov 28, 2026
@@ -90,12 +90,12 @@ const fikri = {
 
 **Recent Issues & PRs**
 
-1. Opened #6 in [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/pull/6) · Nov 28, 2026
-2. Merged #5 in [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/pull/5) · Nov 24, 2026
-3. Closed #6 in [FikFikk/fikpanel](https://github.com/FikFikk/fikpanel/pull/6) · Nov 23, 2026
-4. Commented #6 in [FikFikk/fikpanel](https://github.com/FikFikk/fikpanel/issues/6#issuecomment-7092143969) · Nov 23, 2026
-5. Merged #5 in [FikFikk/fikpanel](https://github.com/FikFikk/fikpanel/pull/5) · Nov 23, 2026
-6. Opened #6 in [FikFikk/fikpanel](https://github.com/FikFikk/fikpanel/pull/6) · Nov 23, 2026
+1. Merged #8 in [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/pull/8) · Dec 1, 2026
+2. Opened #8 in [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/pull/8) · Dec 1, 2026
+3. Merged #7 in [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/pull/7) · Dec 1, 2026
+4. Opened #7 in [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/pull/7) · Dec 1, 2026
+5. Merged #6 in [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/pull/6) · Dec 1, 2026
+6. Opened #6 in [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/pull/6) · Nov 28, 2026
 
 </td>
 </tr>

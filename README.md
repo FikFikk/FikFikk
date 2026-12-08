@@ -79,11 +79,11 @@ const fikri = {
 **Recent Commits**
 
 1. Committed to a private repository · Dec 7, 2026
-2. Committed to a private repository · Dec 4, 2026
-3. Committed to [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/commit/483d4d29859da52881f774f90ac6ee9c684cbbe6) · Dec 1, 2026
-4. Committed to [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/commit/ba96ebaa9078481427542b3f28e72672f782d805) · Dec 1, 2026
-5. Committed to a private repository · Nov 28, 2026
-6. Committed to a private repository · Nov 28, 2026
+2. Committed to [fikfikk-org/waapi](https://github.com/fikfikk-org/waapi/commit/a365431a50ec6f0e91f99a2e3c466989d472fb1e) · Dec 7, 2026
+3. Committed to a private repository · Dec 7, 2026
+4. Committed to a private repository · Dec 7, 2026
+5. Committed to a private repository · Dec 7, 2026
+6. Committed to a private repository · Dec 4, 2026
 
 </td>
 <td valign="top" width="50%">

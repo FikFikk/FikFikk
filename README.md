@@ -78,24 +78,24 @@ const fikri = {
 
 **Recent Commits**
 
-1. Committed to [FikFikk/fikpanel](https://github.com/FikFikk/fikpanel/commit/858df60085be21278195757891f1d9b920f13ae8) · Dec 20, 2026
-2. Committed to [FikFikk/fikpanel](https://github.com/FikFikk/fikpanel/commit/2af3b3fa7f917863d393fef079f32df081e28ec5) · Dec 19, 2026
-3. Committed to [FikFikk/fikpanel](https://github.com/FikFikk/fikpanel/commit/0130d956d7eafb0f3148e8d5ed159517fde4128a) · Dec 20, 2026
-4. Committed to [FikFikk/fikpanel](https://github.com/FikFikk/fikpanel/commit/c73199d7b045a37a7075b945ac3b12f6b6dfa3a3) · Dec 20, 2026
-5. Committed to [FikFikk/fikpanel](https://github.com/FikFikk/fikpanel/commit/cb5a16390184640dc5c7d1cb52e8e798bc21134f) · Dec 19, 2026
-6. Committed to a private repository · Dec 18, 2026
+1. Committed to a private repository · Dec 22, 2026
+2. Committed to a private repository · Dec 21, 2026
+3. Committed to a private repository · Dec 22, 2026
+4. Committed to a private repository · Dec 21, 2026
+5. Committed to a private repository · Dec 22, 2026
+6. Committed to [FikFikk/fikpanel](https://github.com/FikFikk/fikpanel/commit/4b9017dd2ad37eb2c0bb1f6dc45a3ce96e26d119) · Dec 20, 2026
 
 </td>
 <td valign="top" width="50%">
 
 **Recent Issues & PRs**
 
-1. Merged in a private repository · Dec 16, 2026
-2. Opened in a private repository · Dec 11, 2026
-3. Merged #8 in [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/pull/8) · Dec 1, 2026
-4. Opened #8 in [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/pull/8) · Dec 1, 2026
-5. Merged #7 in [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/pull/7) · Dec 1, 2026
-6. Opened #7 in [FikFikk/franken-crew](https://github.com/FikFikk/franken-crew/pull/7) · Dec 1, 2026
+1. Merged in a private repository · Dec 22, 2026
+2. Opened in a private repository · Dec 22, 2026
+3. Merged in a private repository · Dec 22, 2026
+4. Opened in a private repository · Dec 22, 2026
+5. Merged in a private repository · Dec 16, 2026
+6. Opened in a private repository · Dec 11, 2026
 
 </td>
 </tr>

@@ -80,22 +80,22 @@ const fikri = {
 
 1. Committed to a private repository · Dec 26, 2026
 2. Committed to a private repository · Dec 26, 2026
-3. Committed to a private repository · Dec 24, 2026
-4. Committed to a private repository · Dec 25, 2026
-5. Committed to a private repository · Dec 25, 2026
-6. Committed to a private repository · Dec 23, 2026
+3. Committed to a private repository · Dec 25, 2026
+4. Committed to a private repository · Dec 26, 2026
+5. Committed to a private repository · Dec 26, 2026
+6. Committed to a private repository · Dec 24, 2026
 
 </td>
 <td valign="top" width="50%">
 
 **Recent Issues & PRs**
 
-1. Merged in a private repository · Dec 26, 2026
-2. Opened in a private repository · Dec 26, 2026
-3. Merged in a private repository · Dec 26, 2026
-4. Opened in a private repository · Dec 26, 2026
-5. Merged in a private repository · Dec 26, 2026
-6. Opened in a private repository · Dec 26, 2026
+1. Merged #2 in [FikFikk/filament-wilayah](https://github.com/FikFikk/filament-wilayah/pull/2) · Dec 26, 2026
+2. Opened #2 in [FikFikk/filament-wilayah](https://github.com/FikFikk/filament-wilayah/pull/2) · Dec 26, 2026
+3. Merged #1 in [FikFikk/filament-wilayah](https://github.com/FikFikk/filament-wilayah/pull/1) · Dec 26, 2026
+4. Opened #1 in [FikFikk/filament-wilayah](https://github.com/FikFikk/filament-wilayah/pull/1) · Dec 26, 2026
+5. Commented in a private repository · Dec 26, 2026
+6. Commented in a private repository · Dec 26, 2026
 
 </td>
 </tr>
